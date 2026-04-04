@@ -1016,21 +1016,21 @@
                                 <div class="gallery-grid">
                                     <div class="gallery-item">
                                         <img
-                                            src="./imgs/0e013a10-2fd7-43fc-a311-5f18c191fa8b.jfif"
+                                            src="./imgs/b076752a-55d4-412f-a203-dee33823374b.jfif"
                                             alt="Ảnh 1"
                                         />
                                         <div class="photo-caption">✨</div>
                                     </div>
                                     <div class="gallery-item">
                                         <img
-                                            src="./imgs/31cfcc51-c9f9-4620-a308-1123187d3a42.jfif"
+                                            src="./imgs/08e38c91-ae23-4c96-a70a-629469b2b529.jfif"
                                             alt="Ảnh 2"
                                         />
                                         <div class="photo-caption">💖</div>
                                     </div>
                                     <div class="gallery-item">
                                         <img
-                                            src="./imgs/78573851-8b0b-4ebf-b78f-f3d14cd73193.jfif"
+                                            src="./imgs/0e013a10-2fd7-43fc-a311-5f18c191fa8b.jfif"
                                             alt="Ảnh 3"
                                         />
                                         <div class="photo-caption">🌸</div>
@@ -1241,6 +1241,12 @@
                         if (audioCtx) audioCtx.close();
                     }
                 });
+
+                // Auto-play khi mở quà
+                playing = true;
+                mb.classList.add("playing");
+                mb.textContent = "🎶";
+                playMelody();
             }
 
             function launchConfetti() {
